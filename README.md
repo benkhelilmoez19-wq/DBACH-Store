@@ -56,3 +56,21 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+# 🎮 DBACH STORE - Boutique Gaming
+
+Projet de site e-commerce développé avec **Laravel 11**.
+
+## ✨ Caractéristiques
+- 💎 Design Premium (Glassmorphism & Neon).
+- 🛒 Gestion de panier et catalogue de jeux.
+- 📱 Interface responsive (PC & Mobile).
+- 🛠️ Panel d'administration complet.
+
+## 🚀 Lancement rapide
+1. `git clone https://github.com/benkhelilmoez19-wq/DBACH-Store.git`
+2. `composer install`
+3. `php artisan migrate`
+4. `php artisan serve`
+
+---
+**Développé par Ben Khelil Moez**
